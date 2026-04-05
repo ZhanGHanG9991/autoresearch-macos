@@ -4,3 +4,4 @@ a68824f	1.571152	0.0	keep	delay LR warmdown from 50% to 20% of training
 2b0170d	1.484515	0.0	keep	halve total batch size to 32768 with delayed warmdown
 d9d6d6a	1.454793	0.0	keep	quarter total batch size to 16384 with device batch 8
 bdc3fd4	1.453912	0.0	keep	eighth total batch size to 8192 with device batch 4
+da81f9a	1.469560	0.0	discard	reduce warmdown from 20% to 10% at 8192 total batch
